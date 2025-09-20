@@ -10,7 +10,6 @@
 
 import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
-import type { Email } from '@/lib/types';
 
 const EmailSchema = z.object({
   id: z.string(),
