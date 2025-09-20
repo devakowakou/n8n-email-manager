@@ -6,10 +6,8 @@ import { emails as fallbackEmails } from '@/lib/data';
 function parseSender(sender: string): { name: string; email: string } {
   const match = sender.match(/(.*)<(.*)>/);
   if (match) {
-    // Handles names with quotes, e.g., "n8n.io" <hello@info.n8n.io>
     return { name: match[1].trim().replace(/"/g, ''), email: match[2].trim() };
   }
-  // Handles cases where there's only an email or a name
   return { name: sender, email: sender };
 }
 
