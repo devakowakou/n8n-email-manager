@@ -5,7 +5,7 @@ import { format } from 'date-fns';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useForm } from 'react-hook-form';
 import { z } from 'zod';
-import { Sparkles, Trash2, MailReply } from 'lucide-react';
+import { Sparkles, Trash2, Reply } from 'lucide-react';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
@@ -165,7 +165,7 @@ export function EmailDisplay({ email }: EmailDisplayProps) {
                   {isGenerating ? 'Generating...' : 'Generate with AI'}
                 </Button>
                 <Button type="submit" className="w-full bg-primary hover:bg-primary/90 md:w-auto">
-                  <MailReply className="mr-2 h-4 w-4" />
+                  <Reply className="mr-2 h-4 w-4" />
                   Send
                 </Button>
               </div>
